@@ -1,3 +1,5 @@
+
+
 # go-smsir #
 
 go-smsir is a Go client library for accessing the [sms.ir](https://sms.ir).
@@ -18,7 +20,7 @@ Construct a new smsir client, then use the various services on the client to
 access different parts of the smsir API. For example:
 
 ```go
-client := github.NewClient().WithAuthentication("Your API Key", "Your Secret Key")
+client := smsir.NewClient().WithAuthentication("Your API Key", "Your Secret Key")
 
 // send sms with template
 req := &smsir.UltraFastSendRequest{
